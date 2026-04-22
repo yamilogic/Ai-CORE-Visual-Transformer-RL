@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def cpc_score(z_future, z_pred, weight_matrix):
     # CPC: Scoring the 'Quality' of a future prediction
     # Score = exp( z_future' * W * z_pred )
